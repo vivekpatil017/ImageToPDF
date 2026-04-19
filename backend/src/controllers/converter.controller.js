@@ -54,7 +54,7 @@ const convertText = async (req, res) => {
             })
         );
 
-        // Return only the results array as requested
+        
         return res.status(200).json(processedResults);
 
     } catch (error) {
